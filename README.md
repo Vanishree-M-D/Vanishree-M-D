@@ -111,13 +111,13 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 <p align="center">
   <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api?username=Vanishree-M-D&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=Vanishree-M-D&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"
     alt="GitHub Stats"
   />
 
   <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vanishree-M-D&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vanishree-M-D&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800"
     alt="Top Languages"
   />
 </p>
