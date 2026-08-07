@@ -10,6 +10,16 @@ Passionate Software Developer | Java Enthusiast | Future Software Engineer
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Software+Developer;Java+Developer;Problem+Solver;Full+Stack+Learner;Lifelong+Learner;Always+Building+Something+New+🚀" />
 </p>
 
+
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Vanishree-dev&label=Profile+Views&color=6C63FF&style=for-the-badge"/>
+
+</p>
+
+
+
 ---
 
 ## 👩‍💻 About Me
@@ -146,13 +156,7 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 
 </p>
 
----
 
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Vanishree-dev&label=Profile+Views&color=6C63FF&style=for-the-badge"/>
-
-</p>
 
 ---
 
