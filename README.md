@@ -126,37 +126,6 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 
 </p>
 
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vanishree-dev&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Vanishree-dev&theme=tokyonight&no-frame=true&row=1&column=7"/>
-
-</p>
-
----
-
-# 📌 Coding Journey
-
-<p align="center">
-
-| Coding Competitions | DSA Problems | Coding Streak |
-|:------------------:|:------------:|:-------------:|
-| **15+** | **300+** | **100+ Days** |
-
-</p>
 
 ---
 
@@ -185,16 +154,6 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 <p align="center">
 
 > **"Success is built one commit at a time."**
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Vanishree-dev/Vanishree-dev/output/github-contribution-grid-snake-dark.svg">
 
 </p>
 
