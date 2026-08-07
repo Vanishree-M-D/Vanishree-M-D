@@ -140,7 +140,7 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://github.com/Vanishree-dev">
+<a href="https://github.com/Vanishree-M-D">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
