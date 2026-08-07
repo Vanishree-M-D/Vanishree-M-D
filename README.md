@@ -16,7 +16,7 @@ Passionate Software Developer | Java Enthusiast | Future Software Engineer
 
 <img align="right" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
 
-🎓 Third Year Undergraduate Student
+🎓 Final Year Undergraduate Student
 
 💻 Passionate about Software Development
 
