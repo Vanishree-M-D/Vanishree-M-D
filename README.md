@@ -3,12 +3,12 @@
 </h1>
 
 <h3 align="center">
-Passionate Software Developer | Java Enthusiast 
+Passionate Software Developer | Java Full-Stack Developer
 </h3>
 
-<p align="center">
+ <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Software+Developer;Java+Developer;Problem+Solver;Full+Stack+Learner;Lifelong+Learner;Always+Building+Something+New+🚀" />
-</p>
+</p> 
 
 
 
@@ -16,7 +16,7 @@ Passionate Software Developer | Java Enthusiast
 
 <img src="https://komarev.com/ghpvc/?username=Vanishree-dev&label=Profile+Views&color=6C63FF&style=for-the-badge"/>
 
-</p>
+</p> 
 
 
 
@@ -145,7 +145,7 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 </a>
 
 <a href="https://leetcode.com/u/VanishreeDhavaleshwar/">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://cdn.iconscout.com/icon/free/png-256/free-leetcode-logo-icon-svg-download-png-2944960.png?f=webp"/>
 </a>
 
 </p>
