@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hi 👋, I'm Vanishree Dhavaleshwar
+   I'm Vanishree Dhavaleshwar
 </h1>
 
 <h3 align="center">
@@ -7,7 +7,7 @@ Passionate Software Developer | Java Full-Stack Developer
 </h3>
 
  <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Software+Developer;Java+Developer;Problem+Solver;Full+Stack+Learner;Lifelong+Learner;Always+Building+Something+New+🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Software+Developer;Java+Developer;Problem+Solver;Full+Stack+Learner;Lifelong+Learner;Always+Building+Something+New+" />
 </p> 
 
 
@@ -22,31 +22,30 @@ Passionate Software Developer | Java Full-Stack Developer
 
 ---
 
-## 👩‍💻 About Me
+##  About Me
 
 <img align="right" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
 
-🎓 Final Year Undergraduate Student
+ Final Year Undergraduate Student
 
-💻 Passionate about Software Development
+ Passionate about Software Development
 
-☕ Focused on Java Development
+ Focused on Java Development
 
-🌱 Currently learning Full Stack Development
+ Currently learning Full Stack Development
 
-🧠 Strong interest in Data Structures & Algorithms
+ Strong interest in Data Structures & Algorithms
 
-🚀 Exploring modern technologies every day
+ Exploring modern technologies every day
 
-🎯 Goal: Become a Professional Software Engineer
+ Goal: Become a Professional Software Engineer
 
-⚡ Motto:
 
-> **Code • Learn • Improve • Repeat 🚀**
+> **Code • Learn • Improve • Repeat **
 
 ---
 
-# 🚀 Tech Stack
+# Tech Stack
 
 ### Programming Languages
 
@@ -76,23 +75,23 @@ Passionate Software Developer | Java Full-Stack Developer
 
 ---
 
-# 🌟 Areas of Interest
+#  Areas of Interest
 
-💻 Software Development
+   Software Development
 
-🌐 Full Stack Development
+   Full Stack Development
 
-⚙️ Competitive Programming
+   Competitive Programming
 
-🧠 Algorithmic Thinking
+   Algorithmic Thinking
 
-📚 Exploring New Technologies
+   Exploring New Technologies
 
 ---
 
-# 📂 Featured Projects
+#  Featured Projects
 
-## 🎓 Student Management System
+##  Student Management System
 
 A Java-based application to efficiently manage student records, academic information, and administrative operations using Object-Oriented Programming concepts.
 
@@ -102,7 +101,7 @@ A Java-based application to efficiently manage student records, academic informa
 
 ---
 
-## 🌐 Basic Responsive Web Design
+##  Basic Responsive Web Design
 
 A modern static responsive website developed using HTML5 and CSS3 with clean layouts and mobile-friendly design.
 
@@ -117,7 +116,7 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 
 ---
 
-<h2 align="center">🔥 GitHub Streak</h2>
+<h2 align="center"> GitHub Streak</h2>
 
 <p align="center">
   <img
@@ -128,7 +127,7 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 
 ---
 
-# 🌐 Connect With Me
+#  Connect With Me
 
 <p align="center">
 
@@ -145,14 +144,14 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 </a>
 
 <a href="https://leetcode.com/u/VanishreeDhavaleshwar/">
-<img src="https://cdn.iconscout.com/icon/free/png-256/free-leetcode-logo-icon-svg-download-png-2944960.png?f=webp"/>
+<!-- <img src="https://leetcode.com/static/images/LeetCode_Sharing.png" height:100px width:50px/ > -->
 </a>
 
 </p>
 
 ---
 
-# 💡 Quote
+#  Quote
 
 <p align="center">
 
@@ -166,8 +165,8 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 
 <h3 align="center">
 
-✨ Thanks for visiting my profile! ✨
+   Thanks for visiting my profile!
 
-Keep Coding • Keep Learning • Keep Growing 🚀
+Keep Coding • Keep Learning • Keep Growing 
 
 </h3>
