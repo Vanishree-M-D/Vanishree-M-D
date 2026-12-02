@@ -51,7 +51,7 @@ Passionate Software Developer | Java Enthusiast | Future Software Engineer
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,c" />
+<img src="https://skillicons.dev/icons?i=java" />
 </p>
 
 ### Web Development
