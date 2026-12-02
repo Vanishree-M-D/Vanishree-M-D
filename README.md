@@ -3,7 +3,7 @@
 </h1>
 
 <h3 align="center">
-Passionate Software Developer | Java Enthusiast | Future Software Engineer
+Passionate Software Developer | Java Enthusiast 
 </h3>
 
 <p align="center">
@@ -141,6 +141,10 @@ A modern static responsive website developed using HTML5 and CSS3 with clean lay
 </a>
 
 <a href="https://github.com/Vanishree-M-D">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://leetcode.com/u/VanishreeDhavaleshwar/">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
